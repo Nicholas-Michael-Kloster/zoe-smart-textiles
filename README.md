@@ -1,3 +1,5 @@
+> **Consolidated Repository Notice:** `zoe-smart-textiles` is now maintained inside [**maison-zoe-hardware**](https://github.com/Nicholas-Michael-Kloster/maison-zoe-hardware/tree/main/packages/zoe-smart-textiles).
+
 # zoe-smart-textiles
 
 ![](https://komarev.com/ghpvc/?username=Ablation-Tool&color=grey)
